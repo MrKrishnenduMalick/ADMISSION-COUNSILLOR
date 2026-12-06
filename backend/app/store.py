@@ -155,7 +155,7 @@ class SupabaseStore(MemoryStore):
     def __init__(self, url: str, key: str) -> None:
         super().__init__()
         self.base = url.rstrip("/") + "/rest/v1"
-        self.client = httpx.Client(timeout=6.0, headers={"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+        self.client = httpx.Client(timeout=6.0, headers={"apikey": key, "Content-Type": "application/json"})
 
     def _fail(self, op: str, table: str, e: Exception) -> None:
         self.errors += 1
