@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: adamas-counsellor-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health        # 503 in production when config is invalid or Supabase is missing/unreachable (fails closed)
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: APP_ENV
+        value: production            # fails closed: missing secrets disable the protected features
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: DASHBOARD_PASSWORD      # staff sign-in for the dashboard (legacy DASHBOARD_TOKEN is still read)
+        sync: false
+      - key: ADMIN_PASSWORD          # admin sign-in; required to manage the Vapi connection from Dashboard > Vapi
+        sync: false
+      - key: INTEGRATION_ENCRYPTION_KEY   # Fernet key encrypting the stored Vapi private key (see backend/.env.example)
+        sync: false
+      # PUBLIC_API_URL is optional on Render: RENDER_EXTERNAL_URL is used automatically.
+      # Optional environment-only Vapi setup (the dashboard is the normal way to connect Vapi):
+      - key: VAPI_PUBLIC_KEY
+        sync: false
+      - key: VAPI_ASSISTANT_ID       # legacy name VAPI_PRIMARY_ASSISTANT_ID is still read
+        sync: false
+      - key: VAPI_WEBHOOK_SECRET     # optional; the dashboard connection generates and rotates its own secret
+        sync: false
+      - key: SESSION_SECRET          # signs staff session tokens and salts phone hashes; 32+ random characters
+        generateValue: true
+      - key: TEAM_NOTIFY_WEBHOOK_URL # optional: Slack/Teams/email-relay webhook for new assistance requests
+        sync: false
+      - key: CORS_ORIGINS
+        value: http://localhost:3000
+      - key: CORS_ORIGIN_REGEX       # optional, e.g. ^https://tara-[a-z0-9-]+\.vercel\.app$ for preview deploys
+        sync: false

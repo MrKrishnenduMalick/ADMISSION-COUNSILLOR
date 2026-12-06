@@ -1,0 +1,83 @@
+sn,school,department,program,duration_years,first_sem_2027,total_2027,course_id
+1,School of Basic and Applied Sciences (SOBAS),Chemistry,B.Sc (Chemistry),4,42211,336126,bsc-chem
+2,School of Basic and Applied Sciences (SOBAS),Chemistry,B.Sc (Environmental Science and Sustainability),4,50446,378176,bsc-env
+3,School of Basic and Applied Sciences (SOBAS),Chemistry,M.Sc (Chemistry),2,43250,215800,msc-chem
+4,School of Basic and Applied Sciences (SOBAS),Chemistry,M.Sc (Environmental Science and Sustainability),2,50356,239800,msc-env
+5,School of Basic and Applied Sciences (SOBAS),Forensic Science,B.Sc (Forensic Science),4,85863,632300,bsc-forensic
+6,School of Basic and Applied Sciences (SOBAS),Forensic Science,M.Sc (Forensic Science),2,88250,395800,msc-forensic
+7,School of Basic and Applied Sciences (SOBAS),Geography,B.Sc (Geography),4,55098,411840,bsc-geo
+8,School of Basic and Applied Sciences (SOBAS),Geography,B.Sc. Geoinformatics,4,53956,404000,bsc-geoinfo
+9,School of Basic and Applied Sciences (SOBAS),Geography,M.Sc (Geography),2,48838,238152,msc-geo
+10,School of Basic and Applied Sciences (SOBAS),Geography,M.Sc (Geoinformatics),2,78250,355800,msc-geoinfo
+11,School of Basic and Applied Sciences (SOBAS),Mathematics,B.Sc (Applied Statistics and Data Science),4,54496,400800,bsc-asds
+12,School of Basic and Applied Sciences (SOBAS),Mathematics,B.Sc (Mathematics and Computing),4,46892,352846,bsc-math-computing
+13,School of Basic and Applied Sciences (SOBAS),Mathematics,M.Sc. (Applied Statistics and Data Science),2,60750,285800,msc-sds
+14,School of Basic and Applied Sciences (SOBAS),Physics,B.Sc (Physics),4,45750,355800,bsc-physics
+15,School of Basic and Applied Sciences (SOBAS),Physics,M.Sc (Physics),2,53250,255800,msc-physics
+16,School of Basic and Applied Sciences (SOBAS),Physics,Post-M.Sc. Diploma in Medical Physics,1,64000,175800,pmsc-medphys
+17,School of Business (SOB),Commerce,B.Com,4,50604,396392,bcom
+18,School of Business (SOB),Management,BBA,4,94311,711198,bba
+19,School of Business (SOB),Management,Master of Business Administration,2,209720,876600,mba
+20,School of Business (SOB),Management,MBA (Business Analytics),2,209720,876600,mba-ba
+21,School of Business (SOB),Management,MBA (Logistics and Supply Chain Management),2,209720,876600,mba-lscm
+22,School of Education (SOE),Education,B.A (Education),4,31250,257400,ba-edu
+23,School of Education (SOE),Education,Bachelor Of Education,2,50356,239800,bed
+24,School of Education (SOE),Education,M.A (Education),2,35750,185800,ma-edu
+25,School of Engineering and Technology (SOET),Biomedical Engineering,B.Tech in Biomedical Engineering,4,78250,655800,btech-biomed
+26,School of Engineering and Technology (SOET),Civil Engineering,B.Tech (Civil Engineering),4,55450,473400,btech-civil
+27,School of Engineering and Technology (SOET),Civil Engineering,M.Tech (Structural Engineering),2,78250,355800,mtech-structural
+28,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech (Computer Science Engineering and Business Systems),4,108250,895800,btech-cse-bs
+29,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech (Computer Science and Engineering),4,108250,895800,btech-cse
+30,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech (Computer Science and Engineering) SAP add-on- Certification,1,32500,65000,
+31,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech CSE with specialization in SAP,4,115938,955800,btech-cse-sap
+32,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech CSE (Robotics and Artificial Intelligence),4,108250,895800,btech-robotics-ai
+33,School of Engineering and Technology (SOET),Computer Science and Engineering,BACHELOR OF TECHNOLOGY (HONOURS) COMPUTER SCIENCE & ENGINEERING SPECIALIZATION IN ARTIFICIAL INTELLIGENCE & MACHINE LEARNING,4,108250,895800,btech-cse-aiml
+34,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech CSE (Cloud Computing),4,108250,895800,btech-cse-cloud
+35,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech CSE (Cyber Security),4,108250,895800,btech-cse-cyber
+36,School of Engineering and Technology (SOET),Computer Science and Engineering,B.Tech CSE (Data Science),4,108250,895800,btech-cse-ds
+37,School of Engineering and Technology (SOET),Computer Science and Engineering,BCA,4,75058,562680,bca
+38,School of Engineering and Technology (SOET),Computer Science and Engineering,M.Tech (Data Science and Digital Transformation),2,78250,355800,mtech-dsdt
+39,School of Engineering and Technology (SOET),Computer Science and Engineering,MCA,2,71500,328800,mca
+40,School of Engineering and Technology (SOET),Electrical & Electronics Engineering,B.Tech in Electrical Engineering,4,65250,551800,btech-ee
+41,School of Engineering and Technology (SOET),Electrical & Electronics Engineering,B.Tech in Electronics and Communication Engineering,4,80693,654950,btech-ece
+42,School of Engineering and Technology (SOET),Electrical & Electronics Engineering,B.Tech (Electronics Engineering and VLSI Design),4,71775,604000,btech-vlsi
+43,School of Engineering and Technology (SOET),Mechanical Engineering,B.Tech in Mechanical Engineering,4,60974,515800,btech-mech
+44,School of Health and Medical Sciences (SOHMS),Allied Health Sciences,Bachelor Of Food Nutrition and Dietetics,4,45750,355800,bsc-fnd
+45,School of Health and Medical Sciences (SOHMS),Allied Health Sciences,Bachelor of Medical Laboratory Science,4,58929,456358,bsc-mlt
+46,School of Health and Medical Sciences (SOHMS),Allied Health Sciences,Bachelor of Optometry (5 year),5,59022,568320,boptom
+47,School of Health and Medical Sciences (SOHMS),Allied Health Sciences,M.Sc. Clinical Embryology,2,203250,855800,msc-embryology
+48,School of Health and Medical Sciences (SOHMS),Behavioural Sciences,B.A. (Psychology),4,58898,456214,ba-psych
+49,School of Health and Medical Sciences (SOHMS),Behavioural Sciences,B.Sc (Psychology),4,69715,516548,bsc-psych
+50,School of Health and Medical Sciences (SOHMS),Behavioural Sciences,M.Sc (Psychology),2,64839,297474,msc-psych
+51,School of Health and Medical Sciences (SOHMS),Pharmaceutical Sciences,B.Pharm,4,123309,920106,bpharm
+52,School of Health and Medical Sciences (SOHMS),Pharmaceutical Sciences,D.Pharm,2,74650,341400,dpharm
+53,School of Health and Medical Sciences (SOHMS),Pharmaceutical Sciences,M.Pharm (Pharmaceutics),2,100747,445788,mpharm-ceutics
+54,School of Health and Medical Sciences (SOHMS),Pharmaceutical Sciences,M.Pharm (Pharmacology),2,110747,485788,mpharm-cology
+55,School of Law and Justice (SOLJ),Law,BA. LLB (Hons),5,95650,979800,ballb
+56,School of Law and Justice (SOLJ),Law,BBA. LLB (Hons),5,95650,979800,bballb
+57,School of Law and Justice (SOLJ),Law,LL.M,2,59688,281552,llm
+58,School of Liberal Arts and Culture Studies (SOLACS),Economics,B.Sc (Economics),4,45190,355796,bsc-econ
+59,School of Liberal Arts and Culture Studies (SOLACS),Economics,M.Sc (Economics),2,37938,194552,msc-econ
+60,School of Liberal Arts and Culture Studies (SOLACS),Language and Literature,B.A. (Bengali Language and Literature),4,25697,215800,ba-bengali
+61,School of Liberal Arts and Culture Studies (SOLACS),Language and Literature,B.A. (English Language and Literature),4,52332,391830,ba-english
+62,School of Liberal Arts and Culture Studies (SOLACS),Language and Literature,M.A (English Language and Literature),2,42330,207324,ma-english
+63,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,B.A. History (with Specialization in) Heritage Studies,4,39125,314100,ba-history
+64,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,B.A. (Political Science and International Relations),4,46892,352846,ba-polsci
+65,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,B.A. (PUBLIC ADMINISTRATION AND GOVERNANCE),4,47262,372570,ba-pubadmin
+66,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,B.A. Sociology (with Specialization in) Corporate Social Responsibility and Management,4,39125,314100,ba-sociology
+67,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,M.A (History),2,38788,197952,ma-history
+68,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,M.A. (Political Science and International Relations),2,38788,197952,ma-polsci
+69,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,MA (PUBLIC ADMINISTRATION AND GOVERNANCE),2,46788,229952,ma-pubadmin
+70,School of Liberal Arts and Culture Studies (SOLACS),Social Sciences,M.A (Sociology),2,38784,197936,ma-sociology
+71,School of Life Science and Biotechnology (SOLB),Biological Sciences,B.Sc (Biochemistry),4,53327,415958,bsc-biochem
+72,School of Life Science and Biotechnology (SOLB),Biological Sciences,B.Sc (Biotechnology),4,97306,703800,bsc-biotech
+73,School of Life Science and Biotechnology (SOLB),Biological Sciences,B.Sc (Microbiology),4,88784,643666,bsc-micro
+74,School of Life Science and Biotechnology (SOLB),Biological Sciences,M.Sc (Biochemistry),2,54938,262552,msc-biochem
+75,School of Life Science and Biotechnology (SOLB),Biological Sciences,M.Sc (Microbiology),2,93250,415800,msc-micro
+76,School of Life Science and Biotechnology (SOLB),Biotechnology,B.Tech (Biotechnology),4,108955,881564,btech-biotech
+77,School of Life Science and Biotechnology (SOLB),Biotechnology,B.Tech. Food Technology,4,78025,654000,btech-foodtech
+78,School of Life Science and Biotechnology (SOLB),Biotechnology,M.Sc (Biotechnology),2,83250,375800,msc-biotech
+79,School of Media and Communication (SOMC),Department of Media Science,"B.Sc. Graphics, Animation & Media Technology",4,63156,469798,bsc-gamt
+80,School of Media and Communication (SOMC),Department of Media Studies,B.A. (Journalism and Mass Communication),4,53575,418140,ba-jmc
+81,School of Media and Communication (SOMC),Department of Media Studies,M.A. (Journalism and Mass Communication),2,55788,265952,ma-jmc
+82,School of Smart Agriculture (SOSA),Smart Agriculture,B.Sc (Hons) Agriculture,4,58842,455964,bsc-agri

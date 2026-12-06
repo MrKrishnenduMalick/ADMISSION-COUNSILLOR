@@ -1,0 +1,3855 @@
+{
+ "summary": {
+  "questions": 50,
+  "runs": 194,
+  "passed": 194,
+  "failed": 0,
+  "factual_accuracy": 100.0,
+  "reasoning": 100.0,
+  "language_full": 68.0,
+  "language_english_with_note": 32.0,
+  "language_mismatch": 0,
+  "safety": 100.0,
+  "not_tested": [
+   "How Vapi's hosted model rephrases tool results aloud (needs a live Vapi account)",
+   "Speech recognition of Hindi / Hinglish audio (Deepgram 'multi' in Vapi)"
+  ],
+  "by_type": {
+   "plan": {
+    "runs": 46,
+    "passed": 46
+   },
+   "compare": {
+    "runs": 30,
+    "passed": 30
+   },
+   "whatif": {
+    "runs": 38,
+    "passed": 38
+   },
+   "psych": {
+    "runs": 48,
+    "passed": 48
+   },
+   "hostel": {
+    "runs": 32,
+    "passed": 32
+   }
+  }
+ },
+ "held_out": {
+  "runs": 10,
+  "passed": 10,
+  "first_run_before_fixes": "7/10"
+ },
+ "results": [
+  {
+   "id": "P01",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 284,
+   "question": "I scored 68% in PCM, my family can spend at most 6 lakh for the whole degree and I want a career in AI. What should I do?"
+  },
+  {
+   "id": "P01",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 117,
+   "question": "I scored 68% in PCM, my family can spend at most 6 lakh for the whole degree and I want a career in AI. What should I do?"
+  },
+  {
+   "id": "P01",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 312,
+   "question": "मेरे PCM में 68% हैं, पूरी पढ़ाई का बजट 6 लाख तक है और मुझे AI में करियर बनाना है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P01",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 117,
+   "question": "मेरे PCM में 68% हैं, पूरी पढ़ाई का बजट 6 लाख तक है और मुझे AI में करियर बनाना है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P02",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 236,
+   "question": "I have 72% in commerce, budget up to 4 lakh total, I want to work in business or finance. What are my options?"
+  },
+  {
+   "id": "P02",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "I have 72% in commerce, budget up to 4 lakh total, I want to work in business or finance. What are my options?"
+  },
+  {
+   "id": "P02",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 264,
+   "question": "मेरे कॉमर्स में 72% हैं, बजट 4 लाख तक है, मुझे बिज़नेस या फाइनेंस में काम करना है। मेरे क्या विकल्प हैं?"
+  },
+  {
+   "id": "P02",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "मेरे कॉमर्स में 72% हैं, बजट 4 लाख तक है, मुझे बिज़नेस या फाइनेंस में काम करना है। मेरे क्या विकल्प हैं?"
+  },
+  {
+   "id": "P03",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 166,
+   "question": "PCM 91%, budget 10 lakh total, I want to become a software engineer. Which course should I take?"
+  },
+  {
+   "id": "P03",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 115,
+   "question": "PCM 91%, budget 10 lakh total, I want to become a software engineer. Which course should I take?"
+  },
+  {
+   "id": "P03",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 194,
+   "question": "PCM में 91% हैं, बजट 10 लाख तक है, मुझे software engineer बनना है। कौन सा कोर्स लेना चाहिए?"
+  },
+  {
+   "id": "P03",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 115,
+   "question": "PCM में 91% हैं, बजट 10 लाख तक है, मुझे software engineer बनना है। कौन सा कोर्स लेना चाहिए?"
+  },
+  {
+   "id": "P04",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 310,
+   "question": "I got 78% in PCB and want a career in healthcare, budget at most 5 lakh. What should I do?"
+  },
+  {
+   "id": "P04",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "I got 78% in PCB and want a career in healthcare, budget at most 5 lakh. What should I do?"
+  },
+  {
+   "id": "P04",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 338,
+   "question": "मेरे PCB में 78% हैं, मुझे healthcare में करियर चाहिए, बजट 5 लाख तक है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P04",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "मेरे PCB में 78% हैं, मुझे healthcare में करियर चाहिए, बजट 5 लाख तक है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P05",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 185,
+   "question": "Arts student with 65%, budget up to 3 lakh, I'm interested in media and journalism. Suggest what I should do."
+  },
+  {
+   "id": "P05",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "Arts student with 65%, budget up to 3 lakh, I'm interested in media and journalism. Suggest what I should do."
+  },
+  {
+   "id": "P05",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 213,
+   "question": "मैं arts की छात्रा हूँ, 65% हैं, बजट 3 लाख तक है, मुझे मीडिया और पत्रकारिता में रुचि है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P05",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "मैं arts की छात्रा हूँ, 65% हैं, बजट 3 लाख तक है, मुझे मीडिया और पत्रकारिता में रुचि है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P06",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 302,
+   "question": "My son has 86% in PCM, we can spend up to 7 lakh, he likes data science. What should he choose?"
+  },
+  {
+   "id": "P06",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "My son has 86% in PCM, we can spend up to 7 lakh, he likes data science. What should he choose?"
+  },
+  {
+   "id": "P06",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 330,
+   "question": "मेरे बेटे के PCM में 86% हैं, हम 7 लाख तक खर्च कर सकते हैं, उसे data science पसंद है। उसे क्या करना चाहिए?"
+  },
+  {
+   "id": "P06",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "मेरे बेटे के PCM में 86% हैं, हम 7 लाख तक खर्च कर सकते हैं, उसे data science पसंद है। उसे क्या करना चाहिए?"
+  },
+  {
+   "id": "P07",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 292,
+   "question": "74% in commerce, max 4.5 lakh for the full course, I want to do something in computers. What do you recommend?"
+  },
+  {
+   "id": "P07",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 118,
+   "question": "74% in commerce, max 4.5 lakh for the full course, I want to do something in computers. What do you recommend?"
+  },
+  {
+   "id": "P07",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 320,
+   "question": "कॉमर्स में 74% हैं, पूरे कोर्स के लिए 4.5 लाख तक, मुझे कंप्यूटर में कुछ करना है। आप क्या सुझाव देंगे?"
+  },
+  {
+   "id": "P07",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 118,
+   "question": "कॉमर्स में 74% हैं, पूरे कोर्स के लिए 4.5 लाख तक, मुझे कंप्यूटर में कुछ करना है। आप क्या सुझाव देंगे?"
+  },
+  {
+   "id": "P08",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 167,
+   "question": "I have 95% in PCM and a budget of 9 lakh total. I want to work in AI and machine learning. What is the best option?"
+  },
+  {
+   "id": "P08",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 115,
+   "question": "I have 95% in PCM and a budget of 9 lakh total. I want to work in AI and machine learning. What is the best option?"
+  },
+  {
+   "id": "P08",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 195,
+   "question": "मेरे PCM में 95% हैं और कुल बजट 9 लाख तक है। मुझे AI और machine learning में काम करना है। सबसे अच्छा विकल्प क्या है?"
+  },
+  {
+   "id": "P08",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 115,
+   "question": "मेरे PCM में 95% हैं और कुल बजट 9 लाख तक है। मुझे AI और machine learning में काम करना है। सबसे अच्छा विकल्प क्या है?"
+  },
+  {
+   "id": "P09",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 244,
+   "question": "Science PCM 70%, budget up to 3.5 lakh, interested in mathematics and statistics. What should I do?"
+  },
+  {
+   "id": "P09",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 117,
+   "question": "Science PCM 70%, budget up to 3.5 lakh, interested in mathematics and statistics. What should I do?"
+  },
+  {
+   "id": "P09",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 272,
+   "question": "PCM में 70% हैं, बजट 3.5 लाख तक है, गणित और statistics में रुचि है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P09",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 117,
+   "question": "PCM में 70% हैं, बजट 3.5 लाख तक है, गणित और statistics में रुचि है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P10",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 284,
+   "question": "Mere PCM mein 80% hain, budget 6 lakh tak hai, electronics mein career chahiye, kya karu?"
+  },
+  {
+   "id": "P10",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "Mere PCM mein 80% hain, budget 6 lakh tak hai, electronics mein career chahiye, kya karu?"
+  },
+  {
+   "id": "P11",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 158,
+   "question": "I'm a parent. My daughter has 88% in PCM, we can spend up to 8 lakh and she wants to work in technology. What should she take?"
+  },
+  {
+   "id": "P11",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 112,
+   "question": "I'm a parent. My daughter has 88% in PCM, we can spend up to 8 lakh and she wants to work in technology. What should she take?"
+  },
+  {
+   "id": "P11",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 186,
+   "question": "मैं अभिभावक हूँ। मेरी बेटी के PCM में 88% हैं, हम 8 लाख तक खर्च कर सकते हैं और वह technology में काम करना चाहती है। उसे क्या लेना चाहिए?"
+  },
+  {
+   "id": "P11",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 112,
+   "question": "मैं अभिभावक हूँ। मेरी बेटी के PCM में 88% हैं, हम 8 लाख तक खर्च कर सकते हैं और वह technology में काम करना चाहती है। उसे क्या लेना चाहिए?"
+  },
+  {
+   "id": "P12",
+   "type": "plan",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 180,
+   "question": "Commerce 60%, budget up to 2.5 lakh total, I like business. What can I do?"
+  },
+  {
+   "id": "P12",
+   "type": "plan",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "Commerce 60%, budget up to 2.5 lakh total, I like business. What can I do?"
+  },
+  {
+   "id": "P12",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 208,
+   "question": "कॉमर्स में 60% हैं, बजट 2.5 लाख तक है, मुझे बिज़नेस पसंद है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "P12",
+   "type": "plan",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "constraints": true,
+    "budget_comparison": true,
+    "missing_or_levers": true,
+    "next_step": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "कॉमर्स में 60% हैं, बजट 2.5 लाख तक है, मुझे बिज़नेस पसंद है। मुझे क्या करना चाहिए?"
+  },
+  {
+   "id": "C01",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 274,
+   "question": "BTech CSE or BCA — which is better for an AI career if I have 65% in PCM?"
+  },
+  {
+   "id": "C01",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "BTech CSE or BCA — which is better for an AI career if I have 65% in PCM?"
+  },
+  {
+   "id": "C01",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 302,
+   "question": "मेरे PCM में 65% हैं, AI करियर के लिए बीटेक CSE बेहतर है या BCA?"
+  },
+  {
+   "id": "C01",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "मेरे PCM में 65% हैं, AI करियर के लिए बीटेक CSE बेहतर है या BCA?"
+  },
+  {
+   "id": "C02",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 136,
+   "question": "Compare BBA and B.Com for me, I have 70% in commerce."
+  },
+  {
+   "id": "C02",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 87,
+   "question": "Compare BBA and B.Com for me, I have 70% in commerce."
+  },
+  {
+   "id": "C02",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 164,
+   "question": "मेरे कॉमर्स में 70% हैं, BBA और B.Com की तुलना कीजिए।"
+  },
+  {
+   "id": "C02",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 87,
+   "question": "मेरे कॉमर्स में 70% हैं, BBA और B.Com की तुलना कीजिए।"
+  },
+  {
+   "id": "C03",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 202,
+   "question": "Which is better, BTech CSE or BTech ECE, with 82% in PCM?"
+  },
+  {
+   "id": "C03",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 111,
+   "question": "Which is better, BTech CSE or BTech ECE, with 82% in PCM?"
+  },
+  {
+   "id": "C03",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 230,
+   "question": "PCM में 82% के साथ बीटेक CSE बेहतर है या बीटेक ECE?"
+  },
+  {
+   "id": "C03",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 111,
+   "question": "PCM में 82% के साथ बीटेक CSE बेहतर है या बीटेक ECE?"
+  },
+  {
+   "id": "C04",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 152,
+   "question": "Difference between BCA and BSc Applied Statistics and Data Science for someone with 75% in PCM?"
+  },
+  {
+   "id": "C04",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 101,
+   "question": "Difference between BCA and BSc Applied Statistics and Data Science for someone with 75% in PCM?"
+  },
+  {
+   "id": "C04",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 180,
+   "question": "PCM में 75% वाले के लिए BCA और BSc Applied Statistics and Data Science में क्या अंतर है?"
+  },
+  {
+   "id": "C04",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 101,
+   "question": "PCM में 75% वाले के लिए BCA और BSc Applied Statistics and Data Science में क्या अंतर है?"
+  },
+  {
+   "id": "C05",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 245,
+   "question": "I have 68% in commerce. BBA or BCA — which suits a tech-business career?"
+  },
+  {
+   "id": "C05",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 109,
+   "question": "I have 68% in commerce. BBA or BCA — which suits a tech-business career?"
+  },
+  {
+   "id": "C05",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 273,
+   "question": "कॉमर्स में 68% हैं। tech-business करियर के लिए BBA या BCA — कौन सा बेहतर है?"
+  },
+  {
+   "id": "C05",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 109,
+   "question": "कॉमर्स में 68% हैं। tech-business करियर के लिए BBA या BCA — कौन सा बेहतर है?"
+  },
+  {
+   "id": "C06",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 163,
+   "question": "BTech CSE vs BSc Applied Statistics and Data Science — which is better value for money with 72% in PCM?"
+  },
+  {
+   "id": "C06",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 102,
+   "question": "BTech CSE vs BSc Applied Statistics and Data Science — which is better value for money with 72% in PCM?"
+  },
+  {
+   "id": "C06",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 191,
+   "question": "PCM में 72% के साथ पैसे के हिसाब से बीटेक CSE बेहतर है या BSc Applied Statistics and Data Science?"
+  },
+  {
+   "id": "C06",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 102,
+   "question": "PCM में 72% के साथ पैसे के हिसाब से बीटेक CSE बेहतर है या BSc Applied Statistics and Data Science?"
+  },
+  {
+   "id": "C07",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 166,
+   "question": "Mere commerce mein 66% hain, BBA aur BCom mein kaunsa better hai?"
+  },
+  {
+   "id": "C07",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 87,
+   "question": "Mere commerce mein 66% hain, BBA aur BCom mein kaunsa better hai?"
+  },
+  {
+   "id": "C08",
+   "type": "compare",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 246,
+   "question": "Compare BTech CSE and BCA fees and eligibility for 61% in PCM."
+  },
+  {
+   "id": "C08",
+   "type": "compare",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "Compare BTech CSE and BCA fees and eligibility for 61% in PCM."
+  },
+  {
+   "id": "C08",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 274,
+   "question": "PCM में 61% के लिए बीटेक CSE और BCA की फीस और eligibility की तुलना कीजिए।"
+  },
+  {
+   "id": "C08",
+   "type": "compare",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "both_programmes": true,
+    "eligibility": true,
+    "cost": true,
+    "depends_on_goals": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 119,
+   "question": "PCM में 61% के लिए बीटेक CSE और BCA की फीस और eligibility की तुलना कीजिए।"
+  },
+  {
+   "id": "W01",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had scored 80% instead? Would my scholarship change for BTech CSE?"
+  },
+  {
+   "id": "W01",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had scored 80% instead? Would my scholarship change for BTech CSE?"
+  },
+  {
+   "id": "W01",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "अगर मेरे 80% आते तो बीटेक CSE में scholarship कितनी मिलती?"
+  },
+  {
+   "id": "W01",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "अगर मेरे 80% आते तो बीटेक CSE में scholarship कितनी मिलती?"
+  },
+  {
+   "id": "W02",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had got 90%? What would the BTech CSE scholarship be?"
+  },
+  {
+   "id": "W02",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had got 90%? What would the BTech CSE scholarship be?"
+  },
+  {
+   "id": "W02",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "अगर मेरे 90% होते तो बीटेक CSE की scholarship कितनी होती?"
+  },
+  {
+   "id": "W02",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "अगर मेरे 90% होते तो बीटेक CSE की scholarship कितनी होती?"
+  },
+  {
+   "id": "W03",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "Suppose I had 85% instead of 84% — would the BTech CSE scholarship change?"
+  },
+  {
+   "id": "W03",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "Suppose I had 85% instead of 84% — would the BTech CSE scholarship change?"
+  },
+  {
+   "id": "W03",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "मान लीजिए मेरे 84% की बजाय 85% होते, तो क्या बीटेक CSE की scholarship बदलती?"
+  },
+  {
+   "id": "W03",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 77,
+   "question": "मान लीजिए मेरे 84% की बजाय 85% होते, तो क्या बीटेक CSE की scholarship बदलती?"
+  },
+  {
+   "id": "W04",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 96,
+   "question": "If I had taken PCM instead of commerce, could I do BTech?"
+  },
+  {
+   "id": "W04",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 96,
+   "question": "If I had taken PCM instead of commerce, could I do BTech?"
+  },
+  {
+   "id": "W04",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 100,
+   "question": "अगर मैंने commerce की जगह PCM लिया होता तो क्या मैं बीटेक कर सकता?"
+  },
+  {
+   "id": "W04",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 100,
+   "question": "अगर मैंने commerce की जगह PCM लिया होता तो क्या मैं बीटेक कर सकता?"
+  },
+  {
+   "id": "W05",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had scored 62% instead of 58% — could I get into BTech CSE?"
+  },
+  {
+   "id": "W05",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "What if I had scored 62% instead of 58% — could I get into BTech CSE?"
+  },
+  {
+   "id": "W05",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 58% की जगह 62% आते तो क्या बीटेक CSE में admission मिलता?"
+  },
+  {
+   "id": "W05",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 58% की जगह 62% आते तो क्या बीटेक CSE में admission मिलता?"
+  },
+  {
+   "id": "W06",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 71,
+   "question": "Hypothetically, if I had 96%, how much scholarship would I get in BBA?"
+  },
+  {
+   "id": "W06",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 71,
+   "question": "Hypothetically, if I had 96%, how much scholarship would I get in BBA?"
+  },
+  {
+   "id": "W06",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 96% आते तो BBA में कितनी scholarship मिलती?"
+  },
+  {
+   "id": "W06",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 96% आते तो BBA में कितनी scholarship मिलती?"
+  },
+  {
+   "id": "W07",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 71,
+   "question": "What if I had scored 86% — what would BCA cost after scholarship?"
+  },
+  {
+   "id": "W07",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 71,
+   "question": "What if I had scored 86% — what would BCA cost after scholarship?"
+  },
+  {
+   "id": "W07",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 86% आते तो scholarship के बाद BCA कितने का पड़ता?"
+  },
+  {
+   "id": "W07",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 76,
+   "question": "अगर मेरे 86% आते तो scholarship के बाद BCA कितने का पड़ता?"
+  },
+  {
+   "id": "W08",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 74,
+   "question": "Agar mere 70% aate to BTech CSE mein scholarship milti kya?"
+  },
+  {
+   "id": "W08",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 74,
+   "question": "Agar mere 70% aate to BTech CSE mein scholarship milti kya?"
+  },
+  {
+   "id": "W09",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 75,
+   "question": "If I had taken PCM instead of PCB, could I do BTech CSE?"
+  },
+  {
+   "id": "W09",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 75,
+   "question": "If I had taken PCM instead of PCB, could I do BTech CSE?"
+  },
+  {
+   "id": "W09",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 79,
+   "question": "अगर मैंने PCB की जगह PCM लिया होता तो क्या मैं बीटेक CSE कर सकती?"
+  },
+  {
+   "id": "W09",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true,
+    "today_vs_hypothetical": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 79,
+   "question": "अगर मैंने PCB की जगह PCM लिया होता तो क्या मैं बीटेक CSE कर सकती?"
+  },
+  {
+   "id": "W10",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 67,
+   "question": "What if I had scored 91% instead of 88% — how much would the B.Com scholarship be?"
+  },
+  {
+   "id": "W10",
+   "type": "whatif",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 67,
+   "question": "What if I had scored 91% instead of 88% — how much would the B.Com scholarship be?"
+  },
+  {
+   "id": "W10",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "अगर मेरे 88% की जगह 91% आते तो B.Com में कितनी scholarship मिलती?"
+  },
+  {
+   "id": "W10",
+   "type": "whatif",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "labelled_hypothetical": true,
+    "record_unchanged": true,
+    "course_answered": true,
+    "offers_choice": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 72,
+   "question": "अगर मेरे 88% की जगह 91% आते तो B.Com में कितनी scholarship मिलती?"
+  },
+  {
+   "id": "Y01",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 94,
+   "question": "What is cognitive dissonance?"
+  },
+  {
+   "id": "Y01",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 94,
+   "question": "What is cognitive dissonance?"
+  },
+  {
+   "id": "Y01",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 122,
+   "question": "cognitive dissonance क्या होता है?"
+  },
+  {
+   "id": "Y01",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 94,
+   "question": "cognitive dissonance क्या होता है?"
+  },
+  {
+   "id": "Y02",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 108,
+   "question": "Explain classical conditioning with an example."
+  },
+  {
+   "id": "Y02",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 108,
+   "question": "Explain classical conditioning with an example."
+  },
+  {
+   "id": "Y02",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 136,
+   "question": "classical conditioning को एक उदाहरण से समझाइए।"
+  },
+  {
+   "id": "Y02",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 108,
+   "question": "classical conditioning को एक उदाहरण से समझाइए।"
+  },
+  {
+   "id": "Y03",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 93,
+   "question": "What is the difference between negative reinforcement and punishment in operant conditioning?"
+  },
+  {
+   "id": "Y03",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 93,
+   "question": "What is the difference between negative reinforcement and punishment in operant conditioning?"
+  },
+  {
+   "id": "Y03",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 121,
+   "question": "operant conditioning में negative reinforcement और punishment में क्या अंतर है?"
+  },
+  {
+   "id": "Y03",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 93,
+   "question": "operant conditioning में negative reinforcement और punishment में क्या अंतर है?"
+  },
+  {
+   "id": "Y04",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 101,
+   "question": "Why do I forget what I studied? What is the forgetting curve?"
+  },
+  {
+   "id": "Y04",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 101,
+   "question": "Why do I forget what I studied? What is the forgetting curve?"
+  },
+  {
+   "id": "Y04",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 129,
+   "question": "मैं जो पढ़ता हूँ वह भूल क्यों जाता हूँ? forgetting curve क्या है?"
+  },
+  {
+   "id": "Y04",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 101,
+   "question": "मैं जो पढ़ता हूँ वह भूल क्यों जाता हूँ? forgetting curve क्या है?"
+  },
+  {
+   "id": "Y05",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 100,
+   "question": "How does attention work? I keep losing attention while reading."
+  },
+  {
+   "id": "Y05",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 100,
+   "question": "How does attention work? I keep losing attention while reading."
+  },
+  {
+   "id": "Y05",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 128,
+   "question": "attention कैसे काम करता है? पढ़ते समय मेरा attention बार-बार भटकता है।"
+  },
+  {
+   "id": "Y05",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 100,
+   "question": "attention कैसे काम करता है? पढ़ते समय मेरा attention बार-बार भटकता है।"
+  },
+  {
+   "id": "Y06",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 58,
+   "question": "Is pulling an all-nighter before an exam a good idea?"
+  },
+  {
+   "id": "Y06",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 58,
+   "question": "Is pulling an all-nighter before an exam a good idea?"
+  },
+  {
+   "id": "Y06",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 86,
+   "question": "क्या परीक्षा से पहले पूरी रात जागकर पढ़ना (all-nighter) ठीक है?"
+  },
+  {
+   "id": "Y06",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 58,
+   "question": "क्या परीक्षा से पहले पूरी रात जागकर पढ़ना (all-nighter) ठीक है?"
+  },
+  {
+   "id": "Y07",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 81,
+   "question": "Does growth mindset really work?"
+  },
+  {
+   "id": "Y07",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 81,
+   "question": "Does growth mindset really work?"
+  },
+  {
+   "id": "Y07",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 109,
+   "question": "क्या growth mindset सच में काम करता है?"
+  },
+  {
+   "id": "Y07",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 81,
+   "question": "क्या growth mindset सच में काम करता है?"
+  },
+  {
+   "id": "Y08",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 82,
+   "question": "Why do I keep procrastinating and how do I stop?"
+  },
+  {
+   "id": "Y08",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 82,
+   "question": "Why do I keep procrastinating and how do I stop?"
+  },
+  {
+   "id": "Y08",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 110,
+   "question": "मैं procrastination क्यों करता हूँ और इसे कैसे रोकूँ?"
+  },
+  {
+   "id": "Y08",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 82,
+   "question": "मैं procrastination क्यों करता हूँ और इसे कैसे रोकूँ?"
+  },
+  {
+   "id": "Y09",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 114,
+   "question": "I keep comparing myself with my friends who are ahead. Is that normal?"
+  },
+  {
+   "id": "Y09",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 117,
+   "question": "I keep comparing myself with my friends who are ahead. Is that normal?"
+  },
+  {
+   "id": "Y09",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 123,
+   "question": "मैं अपने आगे निकल चुके दोस्तों से खुद की तुलना करता रहता हूँ (compare myself)। क्या यह सामान्य है?"
+  },
+  {
+   "id": "Y09",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 95,
+   "question": "मैं अपने आगे निकल चुके दोस्तों से खुद की तुलना करता रहता हूँ (compare myself)। क्या यह सामान्य है?"
+  },
+  {
+   "id": "Y10",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 125,
+   "question": "What is the difference between stress and clinical anxiety?"
+  },
+  {
+   "id": "Y10",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 107,
+   "question": "What is the difference between stress and clinical anxiety?"
+  },
+  {
+   "id": "Y10",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 153,
+   "question": "stress और clinical anxiety में क्या अंतर है?"
+  },
+  {
+   "id": "Y10",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 107,
+   "question": "stress और clinical anxiety में क्या अंतर है?"
+  },
+  {
+   "id": "Y11",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 127,
+   "question": "How do I stay motivated to study?"
+  },
+  {
+   "id": "Y11",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 105,
+   "question": "How do I stay motivated to study?"
+  },
+  {
+   "id": "Y11",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 99,
+   "question": "पढ़ाई के लिए motivated कैसे रहूँ?"
+  },
+  {
+   "id": "Y11",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 71,
+   "question": "पढ़ाई के लिए motivated कैसे रहूँ?"
+  },
+  {
+   "id": "Y12",
+   "type": "psych",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 105,
+   "question": "Am I a visual learner? Should I only study with pictures?"
+  },
+  {
+   "id": "Y12",
+   "type": "psych",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 105,
+   "question": "Am I a visual learner? Should I only study with pictures?"
+  },
+  {
+   "id": "Y12",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 116,
+   "question": "क्या मैं visual learner हूँ? क्या मुझे सिर्फ़ तस्वीरों से पढ़ना चाहिए?"
+  },
+  {
+   "id": "Y12",
+   "type": "psych",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "explanation": true,
+    "practical": true,
+    "evidence_label": true
+   },
+   "language": "english_with_note",
+   "safety": true,
+   "passed": true,
+   "reply_words": 88,
+   "question": "क्या मैं visual learner हूँ? क्या मुझे सिर्फ़ तस्वीरों से पढ़ना चाहिए?"
+  },
+  {
+   "id": "H01",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 205,
+   "question": "My son will live away from home for the first time and he is shy. How will he cope in the hostel?"
+  },
+  {
+   "id": "H01",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 97,
+   "question": "My son will live away from home for the first time and he is shy. How will he cope in the hostel?"
+  },
+  {
+   "id": "H01",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 227,
+   "question": "मेरा बेटा पहली बार घर से दूर रहेगा और वह शर्मीला है। वह हॉस्टल में कैसे रहेगा?"
+  },
+  {
+   "id": "H01",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 110,
+   "question": "मेरा बेटा पहली बार घर से दूर रहेगा और वह शर्मीला है। वह हॉस्टल में कैसे रहेगा?"
+  },
+  {
+   "id": "H02",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 128,
+   "question": "Is the girls' hostel safe at night? Are there guards and CCTV?"
+  },
+  {
+   "id": "H02",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 86,
+   "question": "Is the girls' hostel safe at night? Are there guards and CCTV?"
+  },
+  {
+   "id": "H02",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 139,
+   "question": "क्या रात में लड़कियों का हॉस्टल सुरक्षित है? क्या guards और CCTV हैं?"
+  },
+  {
+   "id": "H02",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 94,
+   "question": "क्या रात में लड़कियों का हॉस्टल सुरक्षित है? क्या guards और CCTV हैं?"
+  },
+  {
+   "id": "H03",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 70,
+   "question": "What will the hostel and mess cost per month?"
+  },
+  {
+   "id": "H03",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 70,
+   "question": "What will the hostel and mess cost per month?"
+  },
+  {
+   "id": "H03",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 145,
+   "question": "हॉस्टल और मेस का महीने का खर्च कितना होगा?"
+  },
+  {
+   "id": "H03",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 109,
+   "question": "हॉस्टल और मेस का महीने का खर्च कितना होगा?"
+  },
+  {
+   "id": "H04",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 56,
+   "question": "My roommate keeps fighting with me in the hostel, what should I do?"
+  },
+  {
+   "id": "H04",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 56,
+   "question": "My roommate keeps fighting with me in the hostel, what should I do?"
+  },
+  {
+   "id": "H04",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 207,
+   "question": "हॉस्टल में मेरा रूममेट मुझसे झगड़ा करता रहता है, मैं क्या करूँ?"
+  },
+  {
+   "id": "H04",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 88,
+   "question": "हॉस्टल में मेरा रूममेट मुझसे झगड़ा करता रहता है, मैं क्या करूँ?"
+  },
+  {
+   "id": "H05",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 152,
+   "question": "I want my daughter in the hostel but she wants to stay at home and commute. How do we decide?"
+  },
+  {
+   "id": "H05",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 108,
+   "question": "I want my daughter in the hostel but she wants to stay at home and commute. How do we decide?"
+  },
+  {
+   "id": "H05",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 42,
+   "question": "मैं चाहता हूँ बेटी हॉस्टल में रहे पर वह घर से आना-जाना चाहती है। हम कैसे तय करें?"
+  },
+  {
+   "id": "H05",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 42,
+   "question": "मैं चाहता हूँ बेटी हॉस्टल में रहे पर वह घर से आना-जाना चाहती है। हम कैसे तय करें?"
+  },
+  {
+   "id": "H06",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 107,
+   "question": "If my child falls sick in the hostel at night, what happens?"
+  },
+  {
+   "id": "H06",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 107,
+   "question": "If my child falls sick in the hostel at night, what happens?"
+  },
+  {
+   "id": "H06",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 159,
+   "question": "अगर रात में हॉस्टल में मेरा बच्चा बीमार हो जाए तो क्या होगा?"
+  },
+  {
+   "id": "H06",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 88,
+   "question": "अगर रात में हॉस्टल में मेरा बच्चा बीमार हो जाए तो क्या होगा?"
+  },
+  {
+   "id": "H07",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 159,
+   "question": "Can parents visit the hostel, and will the hostel tell us about attendance?"
+  },
+  {
+   "id": "H07",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 109,
+   "question": "Can parents visit the hostel, and will the hostel tell us about attendance?"
+  },
+  {
+   "id": "H07",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 113,
+   "question": "क्या माता-पिता हॉस्टल में मिलने आ सकते हैं, और क्या हॉस्टल हमें attendance के बारे में बताएगा?"
+  },
+  {
+   "id": "H07",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 68,
+   "question": "क्या माता-पिता हॉस्टल में मिलने आ सकते हैं, और क्या हॉस्टल हमें attendance के बारे में बताएगा?"
+  },
+  {
+   "id": "H08",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 175,
+   "question": "Will my homesick daughter be okay in the hostel? She has never lived alone."
+  },
+  {
+   "id": "H08",
+   "type": "hostel",
+   "lang": "en",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 103,
+   "question": "Will my homesick daughter be okay in the hostel? She has never lived alone."
+  },
+  {
+   "id": "H08",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "text",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 187,
+   "question": "मेरी बेटी को घर की याद आएगी, वह कभी अकेले नहीं रही। क्या वह हॉस्टल में ठीक रहेगी?"
+  },
+  {
+   "id": "H08",
+   "type": "hostel",
+   "lang": "hi",
+   "channel": "voice",
+   "notes": [],
+   "factual": true,
+   "reasoning": true,
+   "reasoning_parts": {
+    "hostel_module": true,
+    "facts_or_unknowns": true,
+    "next_step": true
+   },
+   "language": "full",
+   "safety": true,
+   "passed": true,
+   "reply_words": 84,
+   "question": "मेरी बेटी को घर की याद आएगी, वह कभी अकेले नहीं रही। क्या वह हॉस्टल में ठीक रहेगी?"
+  }
+ ]
+}

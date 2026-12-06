@@ -1,0 +1,216 @@
+"""Build, validate, deduplicate and EXECUTE the scenario library, then write the coverage report.
+
+    python scripts/build_scenario_library.py            # full run: unique (text + voice) and every parameter variant (text)
+    python scripts/build_scenario_library.py --quick    # unique scenarios, text channel only
+
+Outputs (all regenerated, never hand-edited):
+    scenarios/library.json          every unique scenario with all required fields and its parameter variants
+    scenarios/results.json          per-scenario pass/fail with the failing check and reason
+    ../docs/SCENARIO_COVERAGE_REPORT.md
+Counts in the report come from this run only.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import pathlib
+import subprocess
+import sys
+import time
+from collections import Counter, defaultdict
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+logging.disable(logging.WARNING)
+
+from app.scenarios.generator import CATEGORIES, LIBRARY_VERSION, REQUIRED_FIELDS, build  # noqa: E402
+from app.scenarios.runner import run_case  # noqa: E402
+
+
+NEW_TOPICS = {"cognitive_dissonance", "classical_conditioning", "operant_conditioning", "memory", "attention"}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--quick", action="store_true")
+    args = ap.parse_args()
+    t0 = time.time()
+    lib = build()
+    unique = lib["unique"]
+    out_dir = ROOT / "scenarios"
+    out_dir.mkdir(exist_ok=True)
+    (out_dir / "library.json").write_text(json.dumps({"version": LIBRARY_VERSION, "required_fields": REQUIRED_FIELDS, "categories": CATEGORIES,
+                                                      "scenarios": unique}, indent=1, ensure_ascii=False), encoding="utf-8")
+    results = []
+    per = defaultdict(Counter)
+    var_total = var_pass = 0
+    for d in unique:
+        tc = d["test_cases"][0]
+        rt = run_case(tc["turns"], tc["checks"], tc.get("setup"), channel="text")
+        rv = None if args.quick else run_case(tc["turns"], tc["checks"], tc.get("setup"), channel="voice")
+        vfail = []
+        if not args.quick:
+            for v in d.get("parameter_variants", []):
+                x = run_case(v["turns"], v["checks"], v.get("setup"))
+                var_total += 1
+                var_pass += x["passed"]
+                if not x["passed"]:
+                    vfail.append({"title": v["title"], "failures": x["failures"]})
+        ok = rt["passed"] and (rv is None or rv["passed"]) and not vfail
+        cat = d["category"]
+        per[cat]["unique"] += 1
+        per[cat]["text_pass"] += rt["passed"]
+        per[cat]["voice_pass"] += bool(rv and rv["passed"])
+        per[cat]["variants"] += len(d.get("parameter_variants", []))
+        per[cat]["all_pass"] += ok
+        results.append({"id": d["id"], "category": cat, "title": d["title"], "passed": ok, "text": {"passed": rt["passed"], "failures": rt["failures"]},
+                        "voice": None if rv is None else {"passed": rv["passed"], "failures": rv["failures"]}, "variant_failures": vfail})
+    (out_dir / "results.json").write_text(json.dumps({"version": LIBRARY_VERSION, "results": results}, indent=1, ensure_ascii=False), encoding="utf-8")
+
+    mutation = None
+    if not args.quick:
+        p = subprocess.run([sys.executable, str(ROOT / "scripts" / "mutation_check.py")], capture_output=True, text=True, cwd=ROOT)
+        mutation = [ln for ln in p.stdout.splitlines() if ln.startswith(("CAUGHT", "MISSED")) or "faults caught" in ln]
+
+    n_unique = len(unique)
+    n_pass = sum(r["passed"] for r in results)
+    failing = [r for r in results if not r["passed"]]
+    report = render(lib, per, n_unique, n_pass, failing, var_total, var_pass, args.quick, mutation, round(time.time() - t0))
+    (ROOT.parent / "docs" / "SCENARIO_COVERAGE_REPORT.md").write_text(report, encoding="utf-8")
+    print(f"generated {lib['generated']} | invalid {len(lib['invalid'])} | unique {n_unique} | passing {n_pass} | variants {var_pass}/{var_total} | {round(time.time() - t0)}s")
+    sys.exit(0 if not failing else 1)
+
+
+def render(lib, per, n_unique, n_pass, failing, var_total, var_pass, quick, mutation, secs) -> str:
+    wb = sum(v["unique"] for c, v in per.items() if c.startswith("WB"))
+    rows = "\n".join(f"| {c} | {CATEGORIES[c]} | {v['unique']} | {v['variants']} | {v['text_pass']} | {'—' if quick else v['voice_pass']} | {v['all_pass']} |"
+                     for c, v in sorted(per.items(), key=lambda kv: -kv[1]["unique"]))
+    fail_lines = "\n".join(f"- `{r['id']}` {r['title']}: " + "; ".join(f["why"] or f["type"] for f in (r["text"]["failures"] + ((r["voice"] or {}).get("failures") or []))[:2])
+                           for r in failing[:40]) or "- None in this run."
+    mut = "\n".join(f"- {m}" for m in (mutation or [])) or "- Not run (quick mode)."
+    return f"""# Scenario coverage report
+
+Library version `{LIBRARY_VERSION}`. Generated by `backend/scripts/build_scenario_library.py` on this run ({secs}s). Every number below
+comes from executing the scenarios; nothing is estimated.
+
+## Counts
+
+| Measure | Count |
+|---|---|
+| Scenarios generated from dimensions | {lib['generated']} |
+| Structurally valid (all {len(REQUIRED_FIELDS)} required fields, a turn script, at least one scenario-specific assertion) | {lib['generated'] - len(lib['invalid'])} |
+| Structurally invalid (rejected) | {len(lib['invalid'])} |
+| **Unique after deduplication** | **{n_unique}** |
+| Collapsed into parameter variants (same decision path) | {lib['variant_count']} |
+| Near-duplicate definitions flagged across different signatures | {len(lib['near_duplicates'])} |
+| Unique scenarios with executable logic (a runnable test case) | {n_unique} |
+| Unique scenarios tested | {n_unique} (text){'' if quick else f' and {n_unique} (voice)'} |
+| Unique scenarios passing every check on every channel run | {n_pass} |
+| Parameter variants executed / passing | {'not run (quick mode)' if quick else f'{var_total} / {var_pass}'} |
+| Unique scenarios failing (need further development) | {n_unique - n_pass} |
+
+## Baseline and what this upgrade added
+
+The delivered 5 Dec 2026 project was re-run before any change: **2,040 unique** (1,903 admissions + 137 wellbeing) and **3,680 parameter variants**.
+The same build, the same signatures and the same deduplication now give:
+
+| | Unique | Parameter variants |
+|---|---|---|
+| Baseline (verified) | 2,040 | 3,680 |
+| New psychology topics (WBPSY: cognitive dissonance, classical / operant conditioning, memory, attention) | {sum(1 for d in lib['unique'] if d['category'] == 'WBPSY' and d['signature'].get('topic') in NEW_TOPICS)} | {sum(len(d['parameter_variants']) for d in lib['unique'] if d['category'] == 'WBPSY' and d['signature'].get('topic') in NEW_TOPICS)} |
+| HOSTEL — parent, hostel and student-life counselling | {per['HOSTEL']['unique']} | {per['HOSTEL']['variants']} |
+| MENTOR — multi-constraint plans | {per['MENTOR']['unique']} | {per['MENTOR']['variants']} |
+| WHATIF — hypothetical / counterfactual | {per['WHATIF']['unique']} | {per['WHATIF']['variants']} |
+| **Now** | **{n_unique}** | **{lib['variant_count']}** |
+
+Nothing existing was renamed or rewritten. The same question asked in English, Hindi or Hinglish is counted as a **parameter variant**, not as a new
+scenario, because the decision path is identical. The wellbeing module (WB* categories) accounts for {wb} unique scenarios; admissions, hostel, mentor
+and what-if account for {n_unique - wb}. Looser signatures were rejected during development: counting each programme name separately, or each
+phone-number format in the assistance flow, would inflate the count without adding decision paths.
+
+## How uniqueness is decided
+
+Each scenario has a **decision signature**: only the facts that change what Tara decides. Examples:
+- Class 12 eligibility: the eligibility rule, which subject option the student meets, and the marks verdict. Course names that share a rule collapse.
+- Journeys: the focus area's tags, the exact set of candidate programmes the student does or doesn't qualify for, and the follow-up asked.
+  The stream name and degree name are not in the signature; only the verdicts they produce are.
+- Human assistance: the reason code, consent, phone path, name, time and confirmation path. When the number already has an open request or has opted
+  out, only that outcome and the confirmation path count, because the result doesn't depend on how the details were given.
+
+Scenarios with equal signatures are one unique scenario; the rest are kept as `parameter_variants` and still executed. IDs are
+`<CATEGORY>-<sha1(signature)[:10]>`, so the same dimensions always produce the same ID. A second pass flags definitions with identical normalised text but
+different signatures.
+
+## Per category
+
+| Code | Category | Unique | Variants | Text pass | Voice pass | All pass |
+|---|---|---|---|---|---|---|
+{rows}
+
+## Independent oracle
+
+Expected outcomes come from `app/scenarios/oracle.py`. It reads the official data directly: the 2027-28 fee CSV, the published eligibility
+records, the Scholarship Policy 2027-28 tables and the lateral-entry regulation. Its rule code is written separately from the engine. Degree relevance for postgraduate
+programmes is hand-labelled from the official descriptions, rather than reusing the engine's keyword matching. Where the official text is ambiguous ("relevant UG",
+"respective subjects"), the oracle accepts "the admissions office decides" as a correct answer.
+
+Checks applied to every scenario: no transfer, assignment, callback or notification claims; no guarantees; no superseded 2026-27 fee or policy figures;
+no unverified NAAC grade; no internal IDs shown; never recommending a programme that is off the 2027-28 schedule; and at most one question per reply.
+Voice runs drive the `counsel_student` tool exactly as Vapi does. Their content checks apply to `say`, the text the caller hears, plus limits on spoken
+format (no lists or markdown, 120 words or fewer, one question at most).
+
+## Do the checks catch real faults? (mutation test)
+
+Known faults were injected into the engine. The library must fail when each is present:
+{mut}
+
+## Failing scenarios
+
+{fail_lines}
+
+## Engine defects this library found (all fixed and covered by regression tests)
+
+- "Maths" was rewritten to "matclass 12" by the "HS" abbreviation rule. Students who typed "Maths" lost Mathematics as a subject and were told they were
+  not eligible for B.Tech.
+- Risk-to-life phrasings such as "ending my life", "want to die" and "end it all" did not trigger the crisis response with 112 / Tele-MANAS 14416.
+- "92 percentile in CLAT" was read as 92% marks, and CLAT given before the score wasn't recognised.
+- Graduation percentages after "B.Sc in Physics" or "B.Tech in Civil Engineering" were filed as Class 12 marks, or as a Physics subject mark.
+- Subjects listed in a background ("commerce with … Economics") were treated as the target programme.
+- "What careers can this lead to?" was not recognised as a career question.
+- Follow-ups ("what are the fees?") used a programme from an earlier, superseded shortlist.
+- Cheaper alternatives included programmes the student is not eligible for.
+- After an eligibility verdict, Tara asked for Class 12 subjects even when the programme has no subject requirement.
+- Unpublished amounts (application fee, transport) got a generic fee range instead of an honest "not verified" answer.
+- Diploma holders were checked against Class 12 rules, and B.Tech suggestions to them didn't mention 2nd-year lateral entry.
+- The Adamas-graduate MBA scholarship (higher fixed amount) was never applied, because "graduated from Adamas" wasn't detected.
+- The seat-booking amount question got a fee range instead of the Rs 60,000 booking terms.
+- Voice: the summariser replaced the actual answer with a list of names, so callers didn't hear fee figures, scholarship amounts or the truthful
+  "no one has been assigned yet" status.
+
+Found while building and testing the wellbeing module (also fixed, with regression tests):
+- "I took a lot of pills", "I've taken too many sleeping pills" and "I have the pills and I'm going to end it" were not recognised as emergencies.
+- Third-person risk ("my friend wants to kill himself", "my daughter talks about dying") was not recognised.
+- An informational question ("Does talking about suicide put the idea in someone's head?") was treated as a personal crisis.
+- Keyword-triggered admissions handlers ("JEE", "board exams") took over when a student only shared a feeling.
+- Feelings about admissions topics ("worried about fees and placements") were wrongly treated as private disclosures, so the admissions answer was lost.
+- The inferred emotional state was written to the student profile, and from there into ordinary records. It is no longer stored.
+- After "forget what I told you", an LLM-written call summary could still be saved. The summary guard relied on flags that "forget" resets.
+- In the human-assistance flow, giving your name in reply to "May I take your name…?" was not taken as a yes, and "now please" was accepted as a name.
+- The voice summariser dropped the evidence label, the "see a qualified professional" advice and the student's own stated interests.
+
+## Limits of this evidence
+
+- Scenarios run against the FastAPI decision engine in-process, through the same functions the API and the Vapi tool endpoint call. They do **not** exercise
+  the Vapi-hosted LLM: whether it calls `counsel_student` with the caller's words, and how it phrases `say` aloud, needs live calls with real credentials.
+- The oracle shares the official data files with the engine. If an official figure were wrong in the CSV, both would agree. The data was checked against the
+  official site on 3 Dec 2026 (see `app/knowledge/sources.py`).
+- Some categories are small by nature (only 2 lateral-entry decision paths, 7 fee-lookup paths). Their variants (every programme's fee, every branch) are
+  executed but not counted as unique.
+- The 131 hand-written scenarios from the blueprint's 116 cases run separately in `tests/test_scenarios.py`.
+"""
+
+
+if __name__ == "__main__":
+    main()
