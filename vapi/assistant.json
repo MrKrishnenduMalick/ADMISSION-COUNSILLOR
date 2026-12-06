@@ -47,7 +47,6 @@
   "voice": {
     "provider": "cartesia",
     "model": "sonic-3.5",
-    "voiceId": "f91ab3e6-5071-4e15-b016-cde6f2bcd222"
   },
   "transcriber": {
     "provider": "soniox",
