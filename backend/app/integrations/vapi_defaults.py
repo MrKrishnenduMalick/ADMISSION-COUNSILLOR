@@ -13,7 +13,7 @@ from app.prompts import PRIMARY_PROMPT
 
 ASSISTANT_NAME = "Tara - Adamas Admission Counsellor"
 MODEL = {"provider": "openai", "model": "gpt-4.1-mini", "temperature": 0.3}   # Vapi-hosted model: no OpenAI key on Tara's side
-VOICE = {"provider": "cartesia", "model": "sonic-3.5", "voiceId": "f91ab3e6-5071-4e15-b016-cde6f2bcd222"}
+VOICE = {"provider": "cartesia", "model": "sonic-3.5"}
 TRANSCRIBER = {"provider": "soniox", "model": "stt-rt-v6", "languages": []}   # automatic multilingual detection and code-switching
 FIRST_MESSAGE = ("Hello! I'm Tara, the AI admission counsellor for Adamas University. I can help you find the right programme, "
                  "check eligibility, fees and scholarships, and plan your next steps. Are you a student or a parent?")
