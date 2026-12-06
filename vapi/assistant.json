@@ -2,7 +2,7 @@
   "name": "Tara - Adamas Admission Counsellor",
   "model": {
     "provider": "openai",
-    "model": "gpt-4o-mini",
+    "model": "gpt-4.1-mini",
     "temperature": 0.3,
     "messages": [
       {
@@ -45,13 +45,14 @@
     "tools": []
   },
   "voice": {
-    "provider": "11labs",
-    "voiceId": "Lw21wLjWqPPaL3TcYWek"
+    "provider": "cartesia",
+    "model": "sonic-3.5",
+    "voiceId": "f91ab3e6-5071-4e15-b016-cde6f2bcd222"
   },
   "transcriber": {
-    "provider": "deepgram",
-    "model": "nova-3",
-    "language": "multi"
+    "provider": "soniox",
+    "model": "stt-rt-v6",
+    "languages": []
   },
   "firstMessageMode": "assistant-speaks-first",
   "firstMessage": "Hello! I'm Tara, the AI admission counsellor for Adamas University. I can help you find the right programme, check eligibility, fees and scholarships, and plan your next steps. Are you a student or a parent?",
